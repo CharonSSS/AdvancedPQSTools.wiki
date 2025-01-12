@@ -8,7 +8,7 @@ Same as **VertexHeightMap16Grayscale**, **VertexMitchellNetravaliHeightMap16** u
 * (Not a mod) Use [TopoConv](https://github.com/KSP-RO/RSS-Textures/tree/master/tools/TopoConv) to get the proper 16-bit DDS format grayscale heightmap
 * (Not a mod) [GrayscaleGenerator](https://github.com/newo-ether/GrayscaleGenerator) is a tool to generate grayscale maps for 3D models. Specifically, it calculates the distance of each point on the surface relative to the origin point, and converts the result to an image using spherical projection. This project aims to solve the problem of importing custom celestial bodies into **_Kerbal Space Program_**. **You can use this tool to generate 16-bit grayscale heightmap directly from 3D models**
 ### Incompatibilities: No
-### Usage:
+### Usage: (Check [Niako's Wiki of VertexMitchellNetravaliHeightMap](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/wiki) for more)
 	Kopernicus
 	{
 		Body
@@ -25,6 +25,9 @@ Same as **VertexHeightMap16Grayscale**, **VertexMitchellNetravaliHeightMap16** u
 						scaleDeformityByRadius = false/true
 						order = order_value
 						enabled = true/false
+
+						B = 0.33333333
+						C = 0.33333333
 					}
 				}
 			}
