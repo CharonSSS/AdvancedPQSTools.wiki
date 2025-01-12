@@ -2,8 +2,8 @@
 
 There are currently 3 parts included in this mod:
 
-* VertexHeightMap16Grayscale
-
 * BoundedDecal
+
+* VertexHeightMap16Grayscale
 
 * VertexMitchellNetravaliHeightMap16
