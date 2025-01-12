@@ -1,6 +1,6 @@
 This part is a fork of **_VertexMitchellNetravaliHeightMap_ by Niako**, forked by **ballisticfox**.
 
-Same as **PQSMod_VertexHeightMap16Grayscale**, **VertexMitchellNetravaliHeightMap16** uses 16bit grayscale heightmap too but uses bicubic sampling for a smoother terrain.
+Same as **VertexHeightMap16Grayscale**, **VertexMitchellNetravaliHeightMap16** uses 16bit grayscale heightmap too but uses bicubic sampling for a smoother terrain.
 
 ### Dependencies:
 * ModuleManager
