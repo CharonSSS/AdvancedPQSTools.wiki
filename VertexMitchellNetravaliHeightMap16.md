@@ -31,6 +31,6 @@ Same as **VertexHeightMap16Grayscale**, **VertexMitchellNetravaliHeightMap16** u
 		}
 	}
 
-All credits give to KSP-RO team.
+All credits give to Niako.
 
-License: CC-BY-NC-SA, the same as RealSolarSystem.
+License: MIT License - Copyright (c) 2022 Niako
